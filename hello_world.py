@@ -9,4 +9,4 @@ print(queue)
 
 a = "Hello, World!"
 print(a.upper())
-print(upper(gigione))
+print(gigione.upper())
