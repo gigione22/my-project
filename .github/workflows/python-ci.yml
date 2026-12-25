@@ -31,3 +31,10 @@ jobs:
 
       - name: Smoke-test hello_world.py
         run: python hello_world.py
+
+  gigione-stage:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create aurelia.txt from ls -la
+        run: ls -la > aurelia.txt
